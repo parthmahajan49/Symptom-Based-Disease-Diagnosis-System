@@ -1,0 +1,19 @@
+{
+  "Flu": ["fever", "cough", "headache", "body ache", "chills"],
+  "Malaria": ["fever", "chills", "sweating", "headache", "nausea"],
+  "Diabetes": ["fatigue", "thirst", "weight loss", "frequent urination", "blurred vision"],
+  "Cold": ["cough", "sneezing", "runny nose", "sore throat", "headache"],
+  "Pneumonia": ["fever", "cough", "chest pain", "shortness of breath", "fatigue"],
+  "Migraine": ["headache", "nausea", "sensitivity to light", "blurred vision", "vomiting"],
+  "Gastroenteritis": ["nausea", "vomiting", "abdominal pain", "diarrhea", "fever"],
+  "Bronchitis": ["cough", "chest pain", "fatigue", "shortness of breath", "sore throat"],
+  "Asthma": ["wheezing", "shortness of breath", "chest pain", "cough", "fatigue"],
+  "Dengue": ["fever", "headache", "joint pain", "rash", "vomiting"],
+  "Anemia": ["fatigue", "weakness", "pale skin", "shortness of breath", "dizziness"],
+  "Allergic Rhinitis": ["sneezing", "runny nose", "itchy eyes", "nasal congestion", "sore throat"],
+  "Sinusitis": ["headache", "runny nose", "facial pain", "nasal congestion", "fever"],
+  "Strep Throat": ["sore throat", "fever", "headache", "swollen lymph nodes", "fatigue"],
+  "Urinary Tract Infection": ["frequent urination", "burning urination", "abdominal pain", "fever", "back pain"],
+  "Hypertension": ["headache", "fatigue", "blurred vision", "chest pain", "dizziness"],
+  "Food Poisoning": ["nausea", "vomiting", "abdominal pain", "diarrhea", "fever"]
+}
